@@ -1,4 +1,4 @@
-# Armadillo - high quality C++ linear algebra library
+# Armadillo - C++ linear algebra library
 
 * Download latest version: http://arma.sourceforge.net/download.html
 
