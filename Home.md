@@ -5,11 +5,8 @@
 # Main links
 
 * [Download latest version](http://arma.sourceforge.net/download.html)
-
 * [API documentation](http://arma.sourceforge.net/docs.html) (classes, functions, example code)
-
 * [Frequently Asked Questions](http://arma.sourceforge.net/faq.html)
-
 * [Source code repo](http://github.com/conradsnicta/armadillo-code)
 
 ---
@@ -17,13 +14,9 @@
 # Overview
 
 * Fast C++ matrix library with easy to use functions and syntax, deliberately similar to Matlab
-
 * Internally uses template meta-programming techniques to improve efficiency
-
 * Also provides efficient wrappers for LAPACK, BLAS and ATLAS libraries, including high-performance versions such as OpenBLAS and Intel MKL
-
 * Useful for machine learning, pattern recognition, signal processing, bioinformatics, statistics, finance, etc
-
 * Available under a commercially friendly open-source license
 
 ---
@@ -42,3 +35,15 @@
 * Useful for prototyping directly in C++
 * Useful for conversion of research code into production environments
 * Distributed under the permissive Apache 2.0 license
+
+---
+
+# Citation
+
+* Please cite the following article if you use Armadillo in your research and/or software. Citations are useful for the continued development and maintenance of the library.
+
+  > **Conrad Sanderson and Ryan Curtin.**<br>
+  > **Armadillo: a template-based C++ library for linear algebra.**<br>
+  > **Journal of Open Source Software, Vol. 1, pp. 26, 2016.**<br>
+  
+
