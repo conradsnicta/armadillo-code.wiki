@@ -7,7 +7,7 @@
 * [Download latest version](http://arma.sourceforge.net/download.html)
 * [API documentation](http://arma.sourceforge.net/docs.html) (classes, functions, example code)
 * [Frequently Asked Questions](http://arma.sourceforge.net/faq.html)
-* [Source code repo](http://github.com/conradsnicta/armadillo-code)
+* [Source code repo](http://gitlab.com/conradsnicta/armadillo-code)
 
 ---
 
