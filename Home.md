@@ -40,10 +40,14 @@
 
 # Citation
 
-* Please cite the following article if you use Armadillo in your research and/or software. Citations are useful for the continued development and maintenance of the library.
+* Please cite the following papers if you use Armadillo in your research and/or software. Citations are useful for the continued development and maintenance of the library.
 
   > **Conrad Sanderson and Ryan Curtin.**<br>
   > **Armadillo: a template-based C++ library for linear algebra.**<br>
   > **Journal of Open Source Software, Vol. 1, pp. 26, 2016.**<br>
-  
+  > <br>
+  > **Conrad Sanderson and Ryan Curtin.**<br>
+  > **A User-Friendly Hybrid Sparse Matrix Class in C++.**<br>
+  > **Lecture Notes in Computer Science (LNCS), Vol. 10931, pp. 422-430, 2018.**<br>
+
 
