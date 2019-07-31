@@ -25,7 +25,7 @@
 
 * Easy to use
 * Many MATLAB like functions
-* Efficient classes for vectors, matrices, cubes (3rd order tensors) and fields
+* Efficient classes for vectors, matrices, and cubes (3rd order tensors); dense and sparse matrices are supported
 * Fast singular value decomposition (SVD), eigen decomposition, QR, LU, Cholesky, FFT
 * Statistical modelling using Gaussian Mixture Models (GMM)
 * Clustering using K-means and Expectation Maximisation
@@ -40,14 +40,15 @@
 
 # Citation
 
-* Please cite the following papers if you use Armadillo in your research and/or software. Citations are useful for the continued development and maintenance of the library.
+* Please cite the following papers if you use Armadillo in your research and/or software.<br>
+Citations are useful for the continued development and maintenance of the library.
 
   > **Conrad Sanderson and Ryan Curtin.**<br>
   > **Armadillo: a template-based C++ library for linear algebra.**<br>
   > **Journal of Open Source Software, Vol. 1, pp. 26, 2016.**<br>
   > <br>
   > **Conrad Sanderson and Ryan Curtin.**<br>
-  > **A User-Friendly Hybrid Sparse Matrix Class in C++.**<br>
-  > **Lecture Notes in Computer Science (LNCS), Vol. 10931, pp. 422-430, 2018.**<br>
+  > **Practical Sparse Matrices in C++ with Hybrid Storage and Template-Based Expression Optimisation.**<br>
+  > **Mathematical and Computational Applications, Vol. 24, No. 3, 2019.**<br>
 
 
